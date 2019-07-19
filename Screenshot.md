@@ -5,4 +5,4 @@
 <img src="../blob/develop/docs/new_login_mobile_20190718.png" alt="Login page on mobile (Android/Chrome): 20190717" height="400"/>
 
 - New user interface: 20190717
-<img src="docs/interface_laptop_20190718.png" alt="New user interface: 20190717" height="400"/>
+<img src="../../docs/interface_laptop_20190718.png" alt="New user interface: 20190717" height="400"/>
