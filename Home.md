@@ -1,4 +1,4 @@
-Welcome to the open_enventory-for-MIT wiki!
+Welcome to the Open Enventory wiki!
 
 # open_enventory
 Github for published Open Enventory for easy development
