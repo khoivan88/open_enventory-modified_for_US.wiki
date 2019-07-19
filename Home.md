@@ -2,6 +2,17 @@ Welcome to the Open Enventory wiki!
 
 # OPEN ENVENTORY
 
+## Table of contents
+
+- [OPEN ENVENTORY](#OPEN-ENVENTORY)
+  - [Table of contents](#Table-of-contents)
+  - [General info](#General-info)
+  - [Technology](#Technology)
+  - [Setup](#Setup)
+  - [User manual](#User-manual)
+  - [Version](#Version)
+  - [Screenshots](#Screenshots)
+
 ## General info
 
 Github for published Open Enventory for easy development
