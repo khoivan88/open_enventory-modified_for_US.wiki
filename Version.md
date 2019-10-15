@@ -70,6 +70,7 @@ TO DO:
 - lib_db_manip.php: edit logging text to reflect chemical containers when 
     being moved from one location to another
 <br/><br/>
+
 2019-05-23:
 - multiple files: Fixed functions for php7 warning
 - Fixed "Set storage for all following containers" in Terminal
