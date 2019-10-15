@@ -1,4 +1,4 @@
-**See [this](#../tree/develop/VERSION.md) for most up-to-date info.**
+**See [this](../tree/develop/VERSION.md) for most up-to-date info.**
 
 TO DO:
 - Add global_settings for root user to turn on location sharing (show locations for users of other databases)
