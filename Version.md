@@ -1,9 +1,10 @@
 **See [this](../tree/develop/VERSION.md) for most up-to-date info.**
-
+<br/><br/>
 TO DO:
 - Add global_settings for root user to turn on location sharing (show locations for users of other databases)
 - create sublocation and include barcode
 - create function to update chemicals through uploading "excel"
+<br/><br/>
 
 2019-09-30:
 - Add storage barcode and person barcode columns in their respective setting pages
@@ -18,7 +19,7 @@ TO DO:
 - Let the cursor default to be in 'Database' input field on login page,
     fix for Firefox
 - Add User guides section
-
+<br/><br/>
 
 2019-07-29:
 - fixed Sigma-Aldrich cannot be accessed from A2 Hosting
@@ -28,12 +29,14 @@ TO DO:
 - add show column for storage
 - add show column for user
 - fix minor issue with "Disposed chemicals" list does not show correct view
+<br/><br/>
 
 2019-07-17:
 - Added date style to yyyy-mm-dd hh:mm:ss when display in OE so there is no confusion in date style
 - Added a new login page with mobile responsive
 - Modified sidenav, topnav to use Bootstrap4
 - Added option for admin user to turn Bootstrap 4 option on/off in global_settings
+<br/><br/>
 
 2019-07-03:
 - fixed bug in Terminal mode: barcodeTerminalAsync.php and lib_language_en.php
@@ -43,6 +46,7 @@ TO DO:
         an error pop-up window appears.
 - modified History log text to add storage_name; also added History log text
         when changing storage in edit mode (lib_db_manip.php, lib_db_manip_edit.php)
+<br/><br/>
 
 2019-06-11:
 - import.php, lib_import.php: added importing function for locations and
@@ -54,16 +58,18 @@ TO DO:
         white space (\t\n) on the right side of the input column
 - topnav.php, style.css.php, lib_global_funcs.php, lib_sidenav_funcs.php
         sidenav.php: edited some fonts, styles
+<br/><br/>
 
 2019-06-04:
 - lib_language_en.php, sidenav.php, barcode_autogeneration.php: 
         Creating option for admin user to auto generate all location and 
         user barcodes while using "Existing barcodes" functions
+<br/><br/>
 
 2019-05-25:
 - lib_db_manip.php: edit logging text to reflect chemical containers when 
     being moved from one location to another
-
+<br/><br/>
 2019-05-23:
 - multiple files: Fixed functions for php7 warning
 - Fixed "Set storage for all following containers" in Terminal
