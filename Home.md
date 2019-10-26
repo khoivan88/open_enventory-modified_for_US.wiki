@@ -1,5 +1,8 @@
 Welcome to the Open Enventory wiki!
 
+Check out this site for the most up-to-date guides: https://open-enventory.gitbook.io/user-guides
+
+
 # OPEN ENVENTORY
 
 ## Table of contents
